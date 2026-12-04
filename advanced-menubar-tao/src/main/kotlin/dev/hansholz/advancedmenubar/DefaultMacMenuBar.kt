@@ -2,7 +2,6 @@
 
 package dev.hansholz.advancedmenubar
 
-import TipsIcon
 import androidx.compose.runtime.Composable
 import dev.hansholz.advancedmenubar.MenuIcon.SFSymbol
 import dev.hansholz.advancedmenubar.utils.majorSystemVersion
@@ -42,8 +41,6 @@ fun TaoDecoratedWindowScope.DefaultMacMenuBar(
     fun symbol(name: String): MenuIcon? = if (majorSystemVersion >= 26) SFSymbol(name) else null
 
     fun symbol26(name: String): MenuIcon? = if (majorSystemVersion == 26) SFSymbol(name) else null
-
-    val tipsIcon = if (majorSystemVersion >= 26) rememberMenuIconFrom(TipsIcon) else null
 
     val editCommandsEnabled = defaultEditMenuEnabled()
 
@@ -104,7 +101,7 @@ fun TaoDecoratedWindowScope.DefaultMacMenuBar(
 
         if (helpMenu) {
             HelpMenu {
-                onHelpClick?.let { AppHelp(onClick = it, icon = tipsIcon) }
+                onHelpClick?.let { AppHelp(onClick = it) }
             }
         }
     }

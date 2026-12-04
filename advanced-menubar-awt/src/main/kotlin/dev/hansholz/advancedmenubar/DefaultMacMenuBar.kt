@@ -2,7 +2,6 @@
 
 package dev.hansholz.advancedmenubar
 
-import TipsIcon
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
@@ -66,8 +65,6 @@ fun FrameWindowScope.DefaultMacMenuBar(
 
     fun symbol26(name: String): MenuIcon? = if (majorSystemVersion == 26) SFSymbol(name) else null
 
-    val tipsIcon = if (majorSystemVersion >= 26) rememberMenuIconFrom(TipsIcon) else null
-
     val editCommandsEnabled = defaultEditMenuEnabled()
 
     AdvancedMacMenuBar(appName) {
@@ -127,7 +124,7 @@ fun FrameWindowScope.DefaultMacMenuBar(
 
         if (helpMenu) {
             HelpMenu {
-                onHelpClick?.let { AppHelp(onClick = it, icon = tipsIcon) }
+                onHelpClick?.let { AppHelp(onClick = it) }
             }
         }
     }
