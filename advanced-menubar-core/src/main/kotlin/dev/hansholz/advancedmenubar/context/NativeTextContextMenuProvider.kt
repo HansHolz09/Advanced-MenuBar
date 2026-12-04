@@ -13,7 +13,6 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
-import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.platform.InterceptPlatformTextInput
 import androidx.compose.ui.platform.PlatformTextInputInterceptor
 import dev.hansholz.advancedmenubar.NativeTextContextMenuBridge.dispatchAsyncOnMain
@@ -43,7 +42,6 @@ fun defaultEditMenuEnabled(): Boolean = LocalEditableTextInputActive.current?.va
  *   `DefaultMacMenuBar` declared in this scope disables its Edit commands while no editable text
  *   input session is active.
  */
-@OptIn(ExperimentalComposeUiApi::class)
 @Composable
 fun NativeTextContextMenuProvider(
     isDark: Boolean? = isSystemInDarkTheme(),

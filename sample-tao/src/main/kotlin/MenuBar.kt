@@ -1,4 +1,3 @@
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.foundation.text.input.delete
 import androidx.compose.foundation.text.input.insert
@@ -44,7 +43,6 @@ import org.jetbrains.compose.resources.stringResource
 import java.awt.datatransfer.DataFlavor
 import java.awt.datatransfer.StringSelection
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun TaoDecoratedWindowScope.MenuBar(
     appName: String,

@@ -21,5 +21,5 @@ java {
 
 dependencies {
     api(projects.advancedMenubarCore)
-    api(libs.nucleus.decorated.window.tao)
+    api(libs.nucleus.window.runtime)
 }

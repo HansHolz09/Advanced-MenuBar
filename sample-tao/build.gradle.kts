@@ -64,3 +64,7 @@ nucleus.application {
         isEnabled = true
     }
 }
+
+tasks.matching { it.name == "generateGraalvmProjectResourceMetadata" }.configureEach {
+    dependsOn(":advanced-menubar-core:Build Native macOS")
+}

@@ -1,4 +1,3 @@
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.foundation.text.input.delete
 import androidx.compose.foundation.text.input.insert
@@ -51,7 +50,6 @@ import java.awt.datatransfer.StringSelection
 import java.awt.event.ComponentAdapter
 import java.awt.event.ComponentEvent
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun FrameWindowScope.MenuBar(
     customMenus: List<Int>,

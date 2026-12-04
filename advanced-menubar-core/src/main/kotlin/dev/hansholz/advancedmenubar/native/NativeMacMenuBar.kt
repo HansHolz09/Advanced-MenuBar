@@ -117,8 +117,8 @@ private object NativeMenuCoordinator {
             EncodedMenu(
                 payload = encoded.payload,
                 callbacks =
-                    encoded.callbacks.mapValues { (_, action) ->
-                        { entry.dispatch(action) }
+                    encoded.callbacks.mapValues { callback ->
+                        { entry.dispatch(callback.value) }
                     },
             )
         if (installedPayload?.contentEquals(next.payload) == true) {

@@ -61,7 +61,7 @@ internal class ComposeTextManagerAdapter private constructor(
         private fun resolveAccessor(wrapperClass: Class<*>): Accessor? {
             val ownerField =
                 wrapperClass.declaredFields
-                    .firstOrNull { it.name == "${'$'}this_textManager" }
+                    .firstOrNull { it.name == $$"$this_textManager" }
                     ?.takeIf { it.trySetAccessible() }
                     ?: return null
             val ownerClass = ownerField.type

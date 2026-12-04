@@ -9,17 +9,16 @@ import dev.hansholz.advancedmenubar.ContextMenuAction
 import dev.hansholz.advancedmenubar.DefaultMacMenuBar
 import dev.hansholz.advancedmenubar.MenuBarLanguage
 import dev.hansholz.advancedmenubar.NativeTextContextMenuProvider
-import kotlin.uuid.ExperimentalUuidApi
 
-@OptIn(ExperimentalUuidApi::class)
 fun main() =
     application {
         val language = remember { mutableStateOf<MenuBarLanguage?>(null) }
         val isDark = remember { mutableStateOf(false) }
 
         val windows = remember { mutableStateListOf("Advanced MenuBar" to true) }
-        windows.forEachIndexed { index, (title, visible) ->
-            if (visible) {
+        windows.forEachIndexed { index, entry ->
+            val title = entry.first
+            if (entry.second) {
                 Window(
                     onCloseRequest = {
                         if (windows.size == 1) {
