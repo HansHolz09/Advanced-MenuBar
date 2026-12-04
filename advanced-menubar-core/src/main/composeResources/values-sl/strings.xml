@@ -7,7 +7,7 @@
     <string name="show_all">Prikaži vse</string>
     <string name="quit">Zapri aplikacijo %1$s</string>
     <string name="file">Datoteka</string>
-    <string name="file_new">Nov</string>
+    <string name="file_new">Novo</string>
     <string name="file_open">Odpri …</string>
     <string name="file_open_recent">Odpri nedavno</string>
     <string name="file_clear_recent">Počisti meni</string>
@@ -37,7 +37,7 @@
     <string name="use_selection_for_find">Uporabi izbor za iskanje</string>
     <string name="jump_to_selection">Skoči na izbiro</string>
     <string name="spelling_and_grammar">Črkovanje in slovnica</string>
-    <string name="toggle_correct_spelling_automatically">Samodejno popravi črkovanje</string>
+    <string name="toggle_correct_spelling_automatically">Samodejno popravljaj črkovanje</string>
     <string name="substitutions">Nadomestitve</string>
     <string name="toggle_smart_quotes">Pametne navednice</string>
     <string name="toggle_smart_dashes">Pametni pomišljaji</string>
@@ -86,7 +86,7 @@
     <string name="enter_full_screen">Preklopi v celozaslonski način</string>
     <string name="exit_full_screen">Zapri celozaslonski način</string>
     <string name="show_sidebar">Prikaži stransko vrstico</string>
-    <string name="hide_sidebar">Skrijte stransko vrstico</string>
+    <string name="hide_sidebar">Skrij stransko vrstico</string>
     <string name="show_tab_bar">Prikaži vrstico z zavihki</string>
     <string name="hide_tab_bar">Skrij vrstico z zavihki</string>
     <string name="window">Okno</string>
