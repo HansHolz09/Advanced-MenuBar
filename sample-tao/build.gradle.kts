@@ -57,7 +57,7 @@ nucleus.application {
         isEnabled = true
         obfuscate = true
         optimize = true
-        configurationFiles.from(project.file("src/main/compose-desktop.pro"))
+        consumerRules = true
     }
 
     graalvm {
