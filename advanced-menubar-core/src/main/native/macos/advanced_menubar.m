@@ -715,6 +715,11 @@ static BOOL ambWritingToolsAreAutomaticallyInserted(void) {
     return automaticMenu != nil && ambMenuContainsAction(automaticMenu, @"showWritingTools:");
 }
 
+static BOOL ambWritingToolsHaveOwnSection(void) {
+    NSOperatingSystemVersion macOS27 = { 27, 0, 0 };
+    return [NSProcessInfo.processInfo isOperatingSystemAtLeastVersion:macOS27];
+}
+
 static NSArray<NSMenuItem *> *ambAutomaticEditItems(NSMenu *mainMenu) {
     NSMenu *source = nil;
     for (NSMenuItem *topItem in mainMenu.itemArray) {
@@ -794,8 +799,11 @@ static NSArray<NSMenuItem *> *ambAutomaticEditItems(NSMenu *mainMenu) {
         }
     }
 
-    NSMutableArray<NSMenuItem *> *items = [NSMutableArray arrayWithCapacity:4];
-    if (writingToolsItem != nil) [items addObject:writingToolsItem];
+    NSMutableArray<NSMenuItem *> *items = [NSMutableArray arrayWithCapacity:5];
+    if (writingToolsItem != nil) {
+        [items addObject:writingToolsItem];
+        if (ambWritingToolsHaveOwnSection()) [items addObject:NSMenuItem.separatorItem];
+    }
     if (autoFillItem != nil) [items addObject:autoFillItem];
     [items addObject:dictationItem];
     [items addObject:emojiItem];
