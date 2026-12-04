@@ -29,6 +29,7 @@ import dev.nucleusframework.window.windowDragArea
 import org.jetbrains.skiko.hostOs
 
 fun main() {
+    System.setProperty("java.awt.headless", "false")
     GraalVmInitializer.initialize()
     taoApplication {
         val language = remember { mutableStateOf<MenuBarLanguage?>(null) }
