@@ -9,7 +9,7 @@
     <string name="file">Файл</string>
     <string name="file_new">Створити</string>
     <string name="file_open">Відкрити…</string>
-    <string name="file_open_recent">Останні документи</string>
+    <string name="file_open_recent">Відкрити недавні</string>
     <string name="file_clear_recent">Очистити меню</string>
     <string name="file_close">Закрити</string>
     <string name="file_close_all">Закрити всі</string>
@@ -49,7 +49,7 @@
     <string name="capitalize">Великі перші літери</string>
     <string name="speech">Мовлення</string>
     <string name="start_speaking">Розпочати читання</string>
-    <string name="stop_speaking">Не промовляти</string>
+    <string name="stop_speaking">Зупинити читання</string>
     <string name="format">Формат</string>
     <string name="font">Шрифт</string>
     <string name="show_fonts">Показати Шрифти</string>

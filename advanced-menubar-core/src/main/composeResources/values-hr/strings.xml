@@ -44,7 +44,7 @@
     <string name="toggle_smart_links">Pametni linkovi</string>
     <string name="toggle_text_replacement">Zamjena teksta</string>
     <string name="transformations">Transformacije</string>
-    <string name="make_upper_case">Pretvori u velika slova</string>
+    <string name="make_upper_case">Pretvaranje u velika slova</string>
     <string name="make_lower_case">Pretvori u mala slova</string>
     <string name="capitalize">Podesi veliko slovo</string>
     <string name="speech">Čitanje</string>

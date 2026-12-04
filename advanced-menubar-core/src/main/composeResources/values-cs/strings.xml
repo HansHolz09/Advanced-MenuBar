@@ -26,7 +26,7 @@
     <string name="edit_cut">Vyjmout</string>
     <string name="edit_copy">Zkopírovat</string>
     <string name="edit_paste">Vložit</string>
-    <string name="paste_and_match_style">Vložit a použít styl</string>
+    <string name="paste_and_match_style">Vložit a přizpůsobit styl</string>
     <string name="edit_delete">Smazat</string>
     <string name="edit_select_all">Vybrat vše</string>
     <string name="find">Hledání</string>
