@@ -27,7 +27,7 @@ dependencies {
     implementation(libs.compose.components.resources)
     implementation(libs.material.symbols)
     implementation(libs.nucleus.graalvm.runtime)
-    implementation(compose.desktop.currentOs)
+    implementation(libs.compose.desktop)
 }
 
 compose.resources {

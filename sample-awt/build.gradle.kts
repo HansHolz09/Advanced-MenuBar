@@ -27,7 +27,7 @@ dependencies {
     implementation(libs.compose.foundation)
     implementation(libs.compose.components.resources)
     implementation(libs.material.symbols)
-    implementation(compose.desktop.currentOs)
+    implementation(libs.compose.desktop)
 }
 
 compose.resources {
